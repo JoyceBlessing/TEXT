@@ -1,0 +1,147 @@
+/*  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a3d62;
+  color: #fff;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+/* HERO */
+.about-hero {
+  background: url('https://images.unsplash.com/photo-1493558103817-58b2924bce98') no-repeat center/cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 40px;
+}
+
+/* ABOUT CONTENT */
+.about-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #ecf0f1;
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+.stat {
+  background: #fff;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.stat h2 {
+  color: #0a3d62;
+}
+
+/* TEAM */
+.team {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.team {
+    text-align: center;
+}
+
+.team h2 {
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.team-member {
+    background:#ff4d6ea5;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-member img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.team-member img:hover {
+    transform: scale(1.09);
+}
+.team-member h3 {
+    margin-top: 10px;
+       
+}
+.team-member h3:hover {
+    color: gold;
+}  
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+}

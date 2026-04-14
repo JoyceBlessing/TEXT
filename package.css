@@ -1,0 +1,122 @@
+/*  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a3d62;
+  color: #fff;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f39c12;
+}
+
+/* HERO */
+.packages-hero {
+  background: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429') no-repeat center/cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.packages-hero h1 {
+  font-size: 40px;
+}
+
+/* PACKAGES */
+.packages {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.package-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.package-card {
+  width: 300px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.package-card:hover {
+  transform: translateY(-10px);
+}
+
+.package-card img {
+  width: 100%;
+}
+
+.package-card h3 {
+  margin: 10px 0;
+}
+
+.price {
+  color: #e67e22;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.package-card ul {
+  list-style: none;
+  padding: 10px;
+}
+
+.package-card ul li {
+  margin: 5px 0;
+}
+
+.package-card button {
+  margin: 10px 0 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #0a3d62;
+  color: #fff;
+  cursor: pointer;
+}
+
+.package-card button:hover {
+  background: #07406b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  .packages-hero h1 {
+    font-size: 28px;
+  }
+}
